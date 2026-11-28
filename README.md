@@ -1,9 +1,9 @@
 # Welcome! 👋
 
-We are saga.dev, an open-source based organization.
+We are Alabama Dynamics, an open-source based organization.
 
 # About 📁
-saga.dev was founded in 2026, to make free, fast, and reliable apps for people.
+Alabama Dynamics was founded in 2026 under the name saga.dev, to make free, fast, and reliable apps for people.
 
 # Highlighted Projects ✏️
 
@@ -13,4 +13,4 @@ saga.dev was founded in 2026, to make free, fast, and reliable apps for people.
 
 # Our Language Stack
 
-![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sagaDevCommunity)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=alabamadynamics)
